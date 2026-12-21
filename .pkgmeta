@@ -1,0 +1,12 @@
+package-as: MeioTimers
+
+move-folders:
+  MeioTimers/addons/MeioTimers: MeioTimers
+
+ignore:
+  - docs
+  - README.md
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown

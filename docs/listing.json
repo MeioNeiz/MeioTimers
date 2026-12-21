@@ -1,0 +1,19 @@
+{
+  "title": "Meio Timers",
+  "summary": "Shows how long your DoTs and crowd control have left, as bars for target and focus.",
+  "cfCategory": "Buffs & Debuffs",
+  "cfExtra": ["Combat"],
+  "wagoCategories": ["Buffs & Debuffs", "Combat"],
+  "gallery": [
+    {
+      "file": "before-after.png",
+      "title": "Before and after",
+      "description": "A warlock's target: four small icons without times, then a bar each for Fear, Bane of Agony, Corruption and Immolate"
+    },
+    {
+      "file": "debuffs.png",
+      "title": "Big debuffs on you",
+      "description": "Debuffs on you as big icons with the seconds left and a border in the dispel colour"
+    }
+  ]
+}

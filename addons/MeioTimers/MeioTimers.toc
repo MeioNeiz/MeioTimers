@@ -1,0 +1,26 @@
+## Interface: 16001
+## Title: MeioTimers
+## Notes: Countdown bars for your DoTs and crowd control on target and focus, big debuffs on you, a warning before your CC ends, bigger cooldown numbers. /timers
+## Version: 0.1.0
+## Author: MeioNeiz
+## X-Website: https://github.com/MeioNeiz/MeioTimers
+## X-License: MIT
+## Category: Meio
+## IconTexture: Interface\Icons\Spell_Shadow_Possession
+## AddonCompartmentFunc: MeioTimers_OnAddonCompartmentClick
+## SavedVariables: MeioTimersDB
+
+Locales\Locale.lua
+Locales\ruRU.lua
+Locales\deDE.lua
+Locales\koKR.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
+CC.lua
+Core.lua
+Bars.lua
+Debuffs.lua
+Alerts.lua
+Cooldowns.lua
+Probe.lua
+Settings.lua
