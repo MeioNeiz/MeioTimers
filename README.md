@@ -8,7 +8,7 @@ For WoW Forever. Does one job: countdowns for your spells and debuffs.
 Meio Timers: a gold bar for Fear with 10 seconds left, then violet bars for Bane of Agony,
 Corruption and Immolate, soonest to end first](docs/before-after.png)
 
-**This is a first version.** The target and focus bars are on; the rest starts off, each with
+**This is the first version.** The target and focus bars are on; the rest starts off, each with
 its own switch in `/timers`. The Test button there shows samples without a fight.
 
 ## What it does
