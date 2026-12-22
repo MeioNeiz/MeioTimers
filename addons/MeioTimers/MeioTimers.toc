@@ -5,6 +5,7 @@
 ## Author: MeioNeiz
 ## X-Website: https://github.com/MeioNeiz/MeioTimers
 ## X-License: MIT
+## X-Curse-Project-ID: 1893161
 ## Category: Meio
 ## IconTexture: Interface\Icons\Spell_Shadow_Possession
 ## AddonCompartmentFunc: MeioTimers_OnAddonCompartmentClick
